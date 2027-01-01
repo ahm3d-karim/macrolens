@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-09-21",
-  "lastUpdated": "2026-07-13",
+  "generatedAt": "2027-01-01",
+  "lastUpdated": "2026-12-16",
   "sources": {
     "agriculture": {
       "source": "World Bank WDI",
@@ -119,8 +119,15 @@
     }
   },
   "revisions": {
-    "changed": 0,
-    "compared": 10367,
-    "largest": null
+    "changed": 206,
+    "compared": 10368,
+    "largest": {
+      "series": "gdp-per-capita",
+      "country": "india",
+      "year": 2025,
+      "from": 2523.44,
+      "to": 2540.05,
+      "absChange": 16.61
+    }
   }
 }
